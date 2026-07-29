@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME - Carnivale.be</title>
+    <link href="https://fonts.googleapis.com/css2?family=Brandon+Grotesque:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="wp-content/uploads/2025/11/cropped-CARNIVALE-favicon-1-32x32.png" sizes="32x32" />
+    <link rel="icon" href="wp-content/uploads/2025/11/cropped-CARNIVALE-favicon-1-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="wp-content/uploads/2025/11/cropped-CARNIVALE-favicon-1-180x180.png" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        /* ---------- Reset ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+           font-family: 'Brandon Grotesque', system-ui, -apple-system, sans-serif;
+            background: #fff;
+            color: #111;
+            line-height: 1.5;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+           
+        }
+
+        /* ---------- Marquee - ÐÐÐ” HEADER, Ð¡Ð›Ð•Ð’Ð ÐÐÐŸÐ ÐÐ’Ðž ---------- */
+        .carousel-container {
+            overflow: hidden;
+            background: #ffe272;
+            padding: 1px 0;
+            white-space: nowrap;
+            border-top: 1px solid #f0d050;
+            border-bottom: 1px solid #f0d050;
+        }
+        .carousel-track {
+            display: inline-block;
+            animation: marqueeRight 160s linear infinite;
+        }
+        .carousel-track span {
+            display: inline-block;
+            padding: 0 10px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            font-size: 14px;
+            color: #222;
+            text-transform: uppercase;
+        }
+        @keyframes marqueeRight {
+             0%   { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+        }
+
+        /* ---------- Header ---------- */
+        .bde-header-builder {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            padding: 12px 0;
+        }
+        .bde-header-builder__container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .bde-columns {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .bde-column {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+        .bde-menu-list {
+            list-style: none;
+            display: flex;
+            gap: 28px;
+            font-weight: 700;
+        }
+        .bde-menu-list a {
+            color: #222;
+            font-size: 17px;
+            letter-spacing: 0.5px;
+            font-family: 'Brandon Grotesque', sans-serif;
+        }
+        .bde-menu-list a:hover {
+            color: #ffe272;
+        }
+
+        .bde-column .bde-text:hover {
+    color: #ffe272;
+}
+        .bde-image img {
+            max-height: 100%;
+            width: auto;
+        }
+        .bde-text {
+            font-size: 17px;
+            font-weight: 700;
+        }
+        .bde-div {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .search-form__button {
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+        .search-form__button svg {
+            width: 22px;
+            height: 22px;
+            fill: #222;
+        }
+        .bde-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #222;
+        }
+
+        /* ---------- Hero ---------- */
+        .bde-image2 {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ---------- Dual heading ---------- */
+        .bde-dual-heading {
+            font-size: 1.2rem;
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            font-family: 'Brandon Grotesque', sans-serif;
+        }
+        .dual-heading--secondary {
+            color: #000; /* Ñ‡ÐµÑ€Ð½Ñ‹Ð¹ */
+    background-color: #ffe284; /* Ð¶ÐµÐ»Ñ‚Ñ‹Ð¹ Ñ„Ð¾Ð½ */
+    font-weight: 400;
+    padding: 0 8px;
+    display: inline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+        }
+        .bde-columns-4489-105 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            padding: 50px 0;
+        }
+        @media (max-width: 768px) {
+            .bde-columns-4489-105 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ---------- WHAT DO WE HAVE? ---------- */
+        .bde-columns-4489-1547 {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            margin: 40px 0;
+        }
+        .bde-column-4489-1548 {
+            flex: 0 0 350px;
+            padding-top: 10px;
+        }
+        .bde-column-4489-1551 {
+            flex: 1;
+            min-width: 0;
+        }
+        .bde-heading-4489-1549 {
+            font-size: 4.8rem;
+            font-weight: 600;
+            line-height: 1.1;
+        }
+        .bde-fancy-divider-4489-1550 {
+            width: 80px;
+            height: 3px;
+            background: #ffe272;
+            margin-top: 12px;
+            margin-bottom: 80px;
+        }
+
+        /* ---------- Swiper ---------- */
+        .bde-advancedslider-4489-1552 {
+            position: relative;
+            width: 95%;
+             
+              
+        }
+        .swiper {
+            width: 100%;
+            padding: 10px 0;
+            overflow: hidden;
+        }
+        .swiper-wrapper {
+            display: flex;
+            align-items: stretch;
+             overflow: visible;
+        }
+        .swiper-slide {
+            width: 280px;
+            height: auto;
+            flex-shrink: 0;
+        }
+        .bde-div-4489-1554 {
+            background: #faf8f5;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            padding: 16px 16px 20px;
+            transition: transform 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .bde-div-4489-1554:hover {
+            transform: translateY(-4px);
+        }
+        .bde-image2-4489-1556 {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 14px;
+            background: #eee;
+        }
+        .bde-heading-4489-1557 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+            color: #111;
+        }
+        .bde-text-4489-1558 {
+            font-size: 0.85rem;
+            color: #666;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+        /* Swiper Navigation - ÐŸÐ ÐžÐ—Ð ÐÐ§ÐÐ«Ð™ Ð¤ÐžÐ, Ð‘Ð•Ð— HOVER */
+        .swiper-button-prev,
+        .swiper-button-next {
+            width: 44px;
+            height: 44px;
+            background: transparent !important;
+            box-shadow: none !important;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: none !important;
+        }
+        .swiper-button-prev {
+            left: -40px;
+        }
+        .swiper-button-next {
+            right: -40px;
+        }
+
+        
+        .swiper-button-prev:hover,
+        .swiper-button-next:hover {
+            background: transparent !important;
+        }
+        .swiper-button-prev:hover svg,
+        .swiper-button-next:hover svg {
+            fill: #222 !important;
+        }
+        .swiper-button-prev::after,
+        .swiper-button-next::after {
+            display: none;
+        }
+        .swiper-button-prev svg,
+        .swiper-button-next svg {
+            width: 32px;
+            height: 32px;
+            fill: #222;
+        }
+
+        @media (max-width: 768px) {
+            .bde-columns-4489-1547 {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .bde-column-4489-1548 {
+                flex: none;
+                width: 100%;
+            }
+            .bde-heading-4489-1549 {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .swiper-button-prev { left: 0; }
+            .swiper-button-next { right: 0; }
+        }
+
+        /* ---------- WE WORK WITH ---------- */
+
+        /* ===== ANIMATED HEADING ===== */
+.bde-animated-heading h2 {
+    font-size: 5.5rem;
+    font-weight: 500;
+    margin: 6px 0;
+    line-height: 1.2;
+}
+
+.bde-animated-heading .word-rotate {
+    font-size: 5.5rem !important;
+}
+
+.bde-animated-heading .word-rotate span {
+    font-size: inherit;
+}
+
+.animated-heading-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+     justify-content: space-between;
+    width: 100%;
+    padding: 4px 0;
+}
+
+.wholesale-link:hover {
+    transform: scale(1.3) translateZ(50px);
+}
+
+.wholesale-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform: scale(1) translateZ(0);
+    will-change: transform;
+}
+
+.wholesale-link svg {
+    width: 80px;
+    height: 80px;
+    display: block;
+    transition: filter 0.3s ease;
+}
+
+/* Добавляем тень для эффекта объёма */
+.wholesale-link:hover svg {
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.15));
+}
+
+
+
+.animated-heading-wrapper .bde-animated-heading {
+    min-width: 200px;
+}
+
+.animated-heading-wrapper .bde-animated-heading h2 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    margin: 6px 0;
+    line-height: 1.2;
+}
+
+/* ===== АНИМАЦИЯ СМЕНЫ СЛОВ ===== */
+.word-rotate {
+    display: inline-block;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.6s ease;
+
+    transform: rotateX(0deg);
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+transition: transform var(--speed, 0.6s) cubic-bezier(0.4, 0, 0.2, 1),
+                opacity var(--speed, 0.6s) ease;
+    will-change: transform;
+}
+
+/* уход */
+.word-rotate.flip-out {
+    transform: rotateX(90deg);
+    opacity: 0;
+}
+
+/* подготовка нового слова */
+.word-rotate.flip-in {
+    transform: rotateX(-90deg);
+    opacity: 0;
+}
+
+/* финал */
+.word-rotate.visible {
+    transform: rotateX(0deg);
+    opacity: 1;
+}
+/* ===== АДАПТИВ ДЛЯ МОБИЛЬНЫХ ===== */
+@media (max-width: 600px) {
+    .bde-animated-heading h2 {
+        font-size: 2.2rem;
+    }
+    .animated-heading-wrapper .bde-animated-heading h2 {
+        font-size: 2.2rem;
+    }
+}
+
+        /* ---------- Stories ---------- */
+        .bde-columns-4489-1371 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 20px 0 40px;
+        }
+        .ee-post {
+            background: #faf8f5;
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+        .ee-post:hover {
+            transform: translateY(-5px);
+        }
+        .ee-post img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        .ee-post h5 {
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+        }
+        .ee-post .bde-text {
+            font-size: 0.95rem;
+            color: #444;
+        }
+        @media (max-width: 700px) {
+            .bde-columns-4489-1371 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ---------- Gallery ---------- */
+       .ee-gallery {
+   display: grid;
+    /* Настраиваем ширину трех колонок: первая широкая, вторая уже, третья под квадрат */
+    grid-template-columns: 1.6fr 0.4fr 1.fr;
+    gap: 16px;
+    margin: 20px 0 0px;
+}
+
+
+.ee-gallery-item {
+    overflow: hidden;
+    border-radius: 24px;
+    background: #111;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    height: 320px; /* Фиксированная высота для аккуратности */
+}
+
+/* Позиции элементов верхнего ряда */
+.item-1 { grid-column: 1 / 2; grid-row: 1 / 2; }
+.item-2 { grid-column: 2 / 3; grid-row: 1 / 2; }
+.item-3 { grid-column: 3 / 4; grid-row: 1 / 2; }
+
+/* 
+  НИЖНИЙ РЯД: 
+  Меняем пропорции колонок для второго ряда (item-4, item-5, item-6), 
+  чтобы вторая сместилась влево, а третья стала шире.
+*/
+
+.ee-gallery1 {
+   display: grid;
+    /* Настраиваем ширину трех колонок: первая широкая, вторая уже, третья под квадрат */
+    grid-template-columns: 1fr 0.5fr 1.6fr;
+    gap: 16px;
+    margin-top: 0px;
+}
+
+
+.item-4 { 
+    grid-column: 1 / 2; 
+    grid-row: 2 / 3; 
+}
+
+.item-5 { 
+    grid-column: 2 / 3.4; /* Сдвигаем влево и немного расширяем зону */
+    grid-row: 2 / 3; 
+}
+
+.item-6 { 
+    grid-column: 3.4 / 4; /* Делаем третью картинку шире остальных в ряду */
+    grid-row: 2 / 3; 
+}
+
+.ee-gallery-item-figure {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.ee-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.ee-gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 768px) {
+
+  .ee-gallery,
+  .ee-gallery1 {
+    grid-template-columns: 1fr; /* одна колонка */
+    gap: 12px;
+  }
+
+  .ee-gallery-item {
+    height: 220px; /* меньше высота */
+  }
+
+  /* СБРОС ВСЕХ ПОЗИЦИЙ */
+  .item-1,
+  .item-2,
+  .item-3,
+  .item-4,
+  .item-5,
+  .item-6 {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+        /* ---------- Footer ---------- */
+        .bde-section-7604-100 {
+            background: #1a1a1a;
+            color: #eee;
+            padding: 50px 0 20px;
+            margin-top: 40px;
+        }
+        .bde-section-7604-100 .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .bde-columns-7604-104 {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+        }
+        .bde-columns-7604-104 h3,
+        .bde-columns-7604-104 h4 {
+            color: #fff;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .bde-columns-7604-104 .bde-text {
+            color: #bbb;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        .bde-menu-list-vertical {
+            list-style: none;
+        }
+        .bde-menu-list-vertical li {
+            margin-bottom: 8px;
+        }
+        .bde-menu-list-vertical a {
+            color: #bbb;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        .bde-menu-list-vertical a:hover {
+            color: #fff;
+        }
+        .bde-social-icons {
+            display: flex;
+            gap: 14px;
+            margin-top: 14px;
+        }
+        .bde-social-icons svg {
+            width: 26px;
+            height: 26px;
+            fill: #ccc;
+            transition: fill 0.3s;
+        }
+        
+        .bde-social-icons svg:hover {
+            fill: #fff;
+        }
+        .bde-fancy-divider-7604-114 {
+            margin: 30px 0 15px;
+            border-top: 1px solid #444;
+        }
+        .bde-rich-text h2 {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: #888;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .bde-rich-text h2 a {
+            color: #aaa;
+            margin: 0 8px;
+            transition: color 0.3s;
+        }
+        .bde-rich-text h2 a:hover {
+            color: #fff;
+        }
+        @media (max-width: 800px) {
+            .bde-columns-7604-104 {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        /* ---------- Misc ---------- */
+       /* Общие стили контейнера для выравнивания элемента вправо */
+       
+.section-container-button1 {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 20px 120px;
+}
+
+
+
+.bde-icon-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    background: transparent;
+    color: #000;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform: scale(1) translateZ(0);
+    will-change: transform;
+}
+
+.bde-icon-box:hover {
+    background: transparent;
+    color: #000;
+    transform: scale(1.1) translateZ(50px);
+}
+
+.bde-icon-box__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    text-align: left;
+}
+
+.bde-icon-box__icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bde-icon-box svg {
+    width: 80px;
+    height: 80px;
+    fill: #000;
+    transition: filter 0.3s ease;
+}
+
+.bde-icon-box:hover svg {
+    fill: #000;
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.15));
+}
+
+        /* ---------- Иконка "Connect with us" ---------- */
+.bde-icon-4489-113.bde-icon {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 10px;
+}
+
+.bde-icon-4489-113 .breakdance-icon-atom {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 28px;
+    text-decoration: none;
+    color: #000;
+    transform: scale(1.3);  /* начальное состояние — чуть увеличена */
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-origin: right center;
+}
+
+.bde-icon-4489-113 .breakdance-icon-atom:hover {
+    transform: scale(1.5);  /* при hover — сильно увеличивается (выдвигается) */
+}
+
+.bde-icon-4489-113 .bde-icon-icon svg {
+    width: 80px;
+    height: 80px;
+}
+
+section:has(.bde-image2[alt="Stories"]) {
+    margin-bottom: 80px;
+}
+
+/* Отступ ПОСЛЕ секции "WHAT DO WE HAVE?" */
+.bde-columns-4489-1547 {
+    margin-bottom: 80px !important;
+}
+
+.section-container .section-title1 {
+  text-align: right;
+   font-size: 2.4rem;
+            font-weight: 700;
+            margin: 30px 0 10px;
+            margin-top: 120px;
+}
+
+
+.section-divider {
+    width: 100%;
+    height: 2px;
+    background-color: #111; /* или #d4d4d4 для более заметной линии */
+    border: none;
+}
+
+
+
+
+
+/* Фиксируем одинаковый размер контейнеров для обеих карточек */
+.masker--lineage,
+.masker--heritage {
+  width: 100%;
+  max-width: 100%;
+  height: 420px; /* подберите нужную вам высоту, например 400px или 450px */
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  
+  /* Растягиваем маску на всю ширину и высоту контейнера, убирая боковые отступы */
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+
+}
+
+/* Пути к маскам */
+.masker--lineage {
+  -webkit-mask-image: url('wp-content/uploads/2025/10/Frame18.png');
+  mask-image: url('wp-content/uploads/2025/10/Frame18.png');
+}
+
+.masker--heritage {
+  -webkit-mask-image: url('wp-content/uploads/2025/10/Frame319.png');
+  mask-image: url('wp-content/uploads/2025/10/Frame319.png');
+}
+
+/* Главный секрет ровных картинок: заполняют блок целиком без искажений */
+.masker--lineage img,
+.masker--heritage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Укажите класс вашей внешней карточки (например, .ee-card или .elementor-grid-item) */
+.ee-post a {
+  display: block;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+
+    </style>
+</head>
+<body>
+
+    <!-- ===== MARQUEE - ÐÐÐ” HEADER, Ð¡Ð›Ð•Ð’Ð ÐÐÐŸÐ ÐÐ’Ðž ===== -->
+    <div class="carousel-container">
+        <div class="carousel-track">
+            <span>BONE * PASTA MANCINI * BURRATA * VINEGARS * RIGATONI * BEEF * PLUMA * BOTTARGA * PORCHETTA * OLD FAT COW * GUINEA FOWL * PECORINO SARDO * RIB EYE * PIERRE OTEIZA * FERMENTS * ARADOA * GORGONZOLA * KINTOA * VACA PUNK * PAPARDELLE * MISO * IBERICO * LAMB * GAME * PIGEON * MASCARPONE * RISOTTO * TXULETON * LA GUINELLE * ANCHOVIES * FREGOLA * BRESAOLA * AGRICOLA PAGLIONE * VENTRESCA OF SARDINES * FRESH PASTA * CHARCUTERIE * LAMB SHOULDER * CAPER LEAVES * HAMS * TENDERLOIN * PIG TROTTERS * CECINA * DAIRY * GOCHUJANG * COLATURA DI ALICI * MAISON GARAT * PASSATA * VEAL * SALCHICHON * JUICES * FERMENTED GARLIC * OILS * OLIVES * CHORIZO * PICKLED VEGETABLES * MOSTARDA * SLOW COOKED OXTAIL * BEEF IN BONE *</span>
+            <span>BONE * PASTA MANCINI * BURRATA * VINEGARS * RIGATONI * BEEF * PLUMA * BOTTARGA * PORCHETTA * OLD FAT COW * GUINEA FOWL * PECORINO SARDO * RIB EYE * PIERRE OTEIZA * FERMENTS * ARADOA * GORGONZOLA * KINTOA * VACA PUNK * PAPARDELLE * MISO * IBERICO * LAMB * GAME * PIGEON * MASCARPONE * RISOTTO * TXULETON * LA GUINELLE * ANCHOVIES * FREGOLA * BRESAOLA * AGRICOLA PAGLIONE * VENTRESCA OF SARDINES * FRESH PASTA * CHARCUTERIE * LAMB SHOULDER * CAPER LEAVES * HAMS * TENDERLOIN * PIG TROTTERS * CECINA * DAIRY * GOCHUJANG * COLATURA DI ALICI * MAISON GARAT * PASSATA * VEAL * SALCHICHON * JUICES * FERMENTED GARLIC * OILS * OLIVES * CHORIZO * PICKLED VEGETABLES * MOSTARDA * SLOW COOKED OXTAIL * BEEF IN BONE *</span>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="bde-header-builder">
+        <div class="bde-header-builder__container">
+            <div class="bde-columns">
+                <div class="bde-column">
+                    <nav>
+                        <ul class="bde-menu-list">
+                            <li><a href="home/index.html">HOME</a></li>
+                            <li><a href="wholesale/index.html">WHOLESALE</a></li>
+                            <li><a href="stories/index.html">STORIES</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="bde-column">
+                    <div class="bde-image">
+                        <img src="wp-content/uploads/2025/04/CARNIVALE-Logo-Main.png" alt="Carnivale Logo" width="1181" height="612" style="max-height:80px;">
+                    </div>
+                </div>
+                <div class="bde-column">
+                    <a href="corporate-giftboxes/index.html" class="bde-text">GIFTING</a>
+                    <a href="https://carnivale.shop/collections/assortiment" class="bde-text">SHOP</a>
+                    <!--<button class="search-form__button" aria-label="Search">
+                        <svg viewBox="0 0 32 32"><path d="M31.008 27.231l-7.58-6.447c-0.784-0.705-1.622-1.029-2.299-0.998 1.789-2.096 2.87-4.815 2.87-7.787 0-6.627-5.373-12-12-12s-12 5.373-12 12 5.373 12 12 12c2.972 0 5.691-1.081 7.787-2.87-0.031 0.677 0.293 1.515 0.998 2.299l6.447 7.58c1.104 1.226 2.907 1.33 4.007 0.23s0.997-2.903-0.23-4.007zM12 20c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8z"/></svg>
+                    </button>
+                    <a href="cart-page/index.html" aria-label="Cart">
+                        <svg width="28" height="28" viewBox="0 0 375 375"><path d="M 69.628906 76.699219 C 8.5625 141.542969 11.640625 244.101562 76.484375 305.167969 C 141.328125 366.234375 243.886719 363.15625 304.953125 298.3125 C 366.019531 233.46875 362.945312 130.910156 298.097656 69.84375 C 233.253906 8.777344 130.699219 11.851562 69.628906 76.699219 Z M 294.496094 288.464844 C 238.84375 347.554688 145.425781 350.359375 86.335938 294.707031 C 27.242188 239.058594 24.4375 145.640625 80.089844 86.546875 C 135.738281 27.453125 229.15625 24.652344 288.25 80.300781 C 347.34375 135.953125 350.144531 229.371094 294.496094 288.464844 Z M 253.191406 122.769531 C 253.453125 123.015625 253.207031 123.277344 253.46875 123.523438 C 253.480469 124.03125 253.496094 124.539062 253.511719 125.046875 L 256.253906 216.433594 C 256.300781 217.957031 255.59375 219.757812 254.359375 221.066406 C 253.128906 222.371094 251.375 223.1875 249.34375 223.246094 C 245.28125 223.371094 242.144531 220.414062 242.023438 216.351562 L 239.800781 142.226562 L 133.425781 255.183594 C 130.714844 258.058594 126.144531 258.195312 123.269531 255.488281 C 120.394531 252.777344 120.257812 248.210938 122.964844 245.332031 L 229.339844 132.378906 L 155.214844 134.601562 C 151.152344 134.722656 148.015625 131.769531 147.894531 127.707031 C 147.773438 123.644531 150.726562 120.507812 154.789062 120.386719 L 246.175781 117.644531 C 246.683594 117.628906 247.191406 117.613281 247.699219 117.597656 C 247.699219 117.597656 248.207031 117.582031 248.46875 117.828125 C 248.730469 118.074219 248.976562 117.8125 249.238281 118.0625 C 249.5 118.308594 249.5 118.308594 250.007812 118.292969 C 250.269531 118.539062 250.269531 118.539062 250.777344 118.523438 C 251.804688 119 252.328125 119.492188 252.867188 120.492188 C 253.128906 120.738281 253.128906 120.738281 253.144531 121.246094 C 253.40625 121.492188 253.40625 121.492188 253.421875 122 C 252.914062 122.015625 253.175781 122.261719 253.191406 122.769531 Z"/></svg>
+                    </a>-->
+                    <a href="my-account/index.html" aria-label="Account">
+                        <svg width="26" height="26" viewBox="0 0 448 512"><path d="M304 128a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM49.3 464H398.7c-8.9-63.3-63.3-112-129-112H178.3c-65.7 0-120.1 48.7-129 112zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section>
+        <div class="section-container">
+            <a href="#scrollworkwithbutton">
+                <img src="wp-content/uploads/2025/10/carnivaleherosection.webp" alt="Carnivale hero" width="1300" height="474" class="bde-image2">
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== INTRO TEXT ===== -->
+    <section>
+        <div class="section-container">
+            <div class="bde-columns-4489-105">
+                <div>
+                    <h1 class="bde-dual-heading">
+                        <span class="dual-heading--primary">The </span>
+                        <span class="dual-heading--secondary">ingredients</span>
+                        <span class="dual-heading--primary"> we offer are the most beautiful souvenirs of the encounters we have with farmers and producers across Europe. Sourcing ingredients is our passion, especially for foods that </span>
+                        <span class="dual-heading--secondary">reflect the craft and soul</span>
+                        <span class="dual-heading--primary"> of their makers.</span>
+                    </h1>
+                </div>
+                <div>
+                    <h1 class="bde-dual-heading">
+                        <span class="dual-heading--primary">Such products tell a story about the makers, their land, and their history, reminding us of something we already carry in our hearts and ancient memory. Whenever we find that distinctive 'taste', it always also comes with </span>
+                        <span class="dual-heading--secondary">originality, seasonality, transparency, patience, and kindness.</span>
+                    </h1>
+                </div>
+                <div>
+                    <h1 class="bde-dual-heading">
+                        <span class="dual-heading--secondary">A total lack of compromise</span>
+                        <span class="dual-heading--primary"> is key, always hoping that the choices we make reflect who we are and what we want to convey, so we can connect with those who recognize themselves in us.</span>
+                    </h1>
+                    <!--<a href="wholesale/index.html" aria-label="Wholesale">
+                        <svg width="40" height="40" viewBox="0 0 375 375"><path d="M 69.628906 76.699219 C 8.5625 141.542969 11.640625 244.101562 76.484375 305.167969 C 141.328125 366.234375 243.886719 363.15625 304.953125 298.3125 C 366.019531 233.46875 362.945312 130.910156 298.097656 69.84375 C 233.253906 8.777344 130.699219 11.851562 69.628906 76.699219 Z M 294.496094 288.464844 C 238.84375 347.554688 145.425781 350.359375 86.335938 294.707031 C 27.242188 239.058594 24.4375 145.640625 80.089844 86.546875 C 135.738281 27.453125 229.15625 24.652344 288.25 80.300781 C 347.34375 135.953125 350.144531 229.371094 294.496094 288.464844 Z M 253.191406 122.769531 C 253.453125 123.015625 253.207031 123.277344 253.46875 123.523438 C 253.480469 124.03125 253.496094 124.539062 253.511719 125.046875 L 256.253906 216.433594 C 256.300781 217.957031 255.59375 219.757812 254.359375 221.066406 C 253.128906 222.371094 251.375 223.1875 249.34375 223.246094 C 245.28125 223.371094 242.144531 220.414062 242.023438 216.351562 L 239.800781 142.226562 L 133.425781 255.183594 C 130.714844 258.058594 126.144531 258.195312 123.269531 255.488281 C 120.394531 252.777344 120.257812 248.210938 122.964844 245.332031 L 229.339844 132.378906 L 155.214844 134.601562 C 151.152344 134.722656 148.015625 131.769531 147.894531 127.707031 C 147.773438 123.644531 150.726562 120.507812 154.789062 120.386719 L 246.175781 117.644531 C 246.683594 117.628906 247.191406 117.613281 247.699219 117.597656 C 247.699219 117.597656 248.207031 117.582031 248.46875 117.828125 C 248.730469 118.074219 248.976562 117.8125 249.238281 118.0625 C 249.5 118.308594 249.5 118.308594 250.007812 118.292969 C 250.269531 118.539062 250.269531 118.539062 250.777344 118.523438 C 251.804688 119 252.328125 119.492188 252.867188 120.492188 C 253.128906 120.738281 253.128906 120.738281 253.144531 121.246094 C 253.40625 121.492188 253.40625 121.492188 253.421875 122 C 252.914062 122.015625 253.175781 122.261719 253.191406 122.769531 Z"/></svg>
+                    </a>-->
+
+                 <div class="bde-icon-4489-113 bde-icon">
+    <a class="breakdance-link bde-icon-icon breakdance-icon-atom" href="wholesale/index.html" target="_self" data-type="url">
+        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 375 374.999991" preserveAspectRatio="xMidYMid meet" version="1.0">
+            <defs>
+                <clipPath id="iconClip">
+                    <path d="M 70.671875 70.671875 L 304.671875 70.671875 L 304.671875 304.671875 L 70.671875 304.671875 Z M 70.671875 70.671875 " clip-rule="nonzero"></path>
+                </clipPath>
+            </defs>
+            <g clip-path="url(#iconClip)">
+                <path fill="#000000" d="M 187.671875 70.753906 C 123.203125 70.753906 70.753906 123.203125 70.753906 187.671875 C 70.753906 252.144531 123.203125 304.59375 187.671875 304.59375 C 252.144531 304.59375 304.59375 252.144531 304.59375 187.671875 C 304.59375 123.203125 252.144531 70.753906 187.671875 70.753906 Z M 260.292969 232.050781 C 260.292969 238.75 254.886719 244.15625 248.191406 244.15625 L 127.15625 244.15625 C 120.457031 244.15625 115.050781 238.75 115.050781 232.050781 L 115.050781 155.558594 L 180.8125 193.484375 C 183.15625 194.855469 185.898438 195.582031 188.640625 195.582031 C 191.386719 195.582031 194.046875 194.933594 196.386719 193.5625 L 260.375 156.609375 L 260.375 232.050781 Z M 260.292969 147.246094 L 192.273438 186.542969 C 190.09375 187.835938 187.027344 187.835938 184.847656 186.542969 L 115.050781 146.277344 L 115.050781 143.292969 C 115.050781 136.597656 120.457031 131.191406 127.15625 131.191406 L 248.191406 131.191406 C 254.886719 131.191406 260.292969 136.597656 260.292969 143.292969 Z M 260.292969 147.246094 " fill-opacity="1" fill-rule="nonzero"></path>
+            </g>
+            <g>
+                <g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(49.47834, 194.506108)">
+                            <path d="M 2 -17.640625 C 1.769531 -14.890625 0.867188 -12.445312 -0.703125 -10.3125 C -2.285156 -8.175781 -4.4375 -6.539062 -7.15625 -5.40625 C -9.875 -4.28125 -13.082031 -3.867188 -16.78125 -4.171875 C -20.3125 -4.460938 -23.332031 -5.34375 -25.84375 -6.8125 C -28.351562 -8.28125 -30.242188 -10.179688 -31.515625 -12.515625 C -32.785156 -14.859375 -33.300781 -17.472656 -33.0625 -20.359375 C -32.914062 -22.179688 -32.519531 -23.835938 -31.875 -25.328125 C -31.238281 -26.816406 -30.296875 -28.363281 -29.046875 -29.96875 L -26.140625 -28.453125 C -27.203125 -27.128906 -28.015625 -25.84375 -28.578125 -24.59375 C -29.148438 -23.34375 -29.503906 -21.898438 -29.640625 -20.265625 C -29.816406 -18.160156 -29.441406 -16.226562 -28.515625 -14.46875 C -27.585938 -12.71875 -26.113281 -11.269531 -24.09375 -10.125 C -22.082031 -8.976562 -19.554688 -8.28125 -16.515625 -8.03125 C -13.628906 -7.789062 -11.085938 -8.046875 -8.890625 -8.796875 C -6.691406 -9.546875 -4.945312 -10.703125 -3.65625 -12.265625 C -2.363281 -13.835938 -1.625 -15.722656 -1.4375 -17.921875 C -1.300781 -19.554688 -1.421875 -21.082031 -1.796875 -22.5 C -2.179688 -23.914062 -2.789062 -25.328125 -3.625 -26.734375 L -0.390625 -27.734375 C 0.484375 -26.191406 1.140625 -24.601562 1.578125 -22.96875 C 2.015625 -21.34375 2.15625 -19.566406 2 -17.640625 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(53.901354, 156.911547)">
+                            <path d="M -19.765625 -23.875 C -18.835938 -26.375 -17.269531 -28.046875 -15.0625 -28.890625 C -12.851562 -29.742188 -10.238281 -29.609375 -7.21875 -28.484375 L 8.421875 -22.6875 L 7.1875 -19.390625 L -8.21875 -25.109375 C -10.382812 -25.910156 -12.222656 -26.023438 -13.734375 -25.453125 C -15.242188 -24.890625 -16.332031 -23.710938 -17 -21.921875 C -17.625 -20.234375 -17.5625 -18.523438 -16.8125 -16.796875 C -16.0625 -15.066406 -14.59375 -13.550781 -12.40625 -12.25 L 2.5 -6.71875 L 1.265625 -3.421875 L -32.484375 -15.9375 L -31.25 -19.234375 L -17.765625 -14.234375 C -18.984375 -15.523438 -19.789062 -16.992188 -20.1875 -18.640625 C -20.582031 -20.296875 -20.441406 -22.039062 -19.765625 -23.875 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(67.665912, 123.402618)">
+                            <path d="M 3.796875 -25.90625 L -6.3125 -11.671875 C -3.832031 -10.171875 -1.515625 -9.5625 0.640625 -9.84375 C 2.804688 -10.132812 4.578125 -11.25 5.953125 -13.1875 C 6.671875 -14.1875 7.226562 -15.265625 7.625 -16.421875 C 8.019531 -17.578125 8.234375 -18.765625 8.265625 -19.984375 L 11.296875 -18.84375 C 11.191406 -17.476562 10.921875 -16.175781 10.484375 -14.9375 C 10.046875 -13.695312 9.351562 -12.414062 8.40625 -11.09375 C 7.070312 -9.207031 5.441406 -7.867188 3.515625 -7.078125 C 1.585938 -6.296875 -0.492188 -6.097656 -2.734375 -6.484375 C -4.984375 -6.878906 -7.234375 -7.878906 -9.484375 -9.484375 C -11.660156 -11.023438 -13.304688 -12.765625 -14.421875 -14.703125 C -15.546875 -16.640625 -16.085938 -18.628906 -16.046875 -20.671875 C -16.015625 -22.710938 -15.320312 -24.6875 -13.96875 -26.59375 C -12.789062 -28.238281 -11.363281 -29.414062 -9.6875 -30.125 C -8.019531 -30.832031 -6.238281 -31.039062 -4.34375 -30.75 C -2.445312 -30.46875 -0.597656 -29.6875 1.203125 -28.40625 C 1.785156 -27.988281 2.285156 -27.570312 2.703125 -27.15625 C 3.117188 -26.738281 3.484375 -26.320312 3.796875 -25.90625 Z M -11.375 -24.703125 C -12.613281 -22.953125 -13.007812 -21.082031 -12.5625 -19.09375 C -12.113281 -17.101562 -10.828125 -15.191406 -8.703125 -13.359375 L -0.3125 -25.171875 C -2.476562 -26.785156 -4.554688 -27.539062 -6.546875 -27.4375 C -8.535156 -27.332031 -10.144531 -26.421875 -11.375 -24.703125 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(89.32471, 95.574024)">
+                            <path d="M -12.109375 -33.65625 C -13.078125 -32.789062 -13.554688 -31.8125 -13.546875 -30.71875 C -13.535156 -29.625 -12.988281 -28.46875 -11.90625 -27.25 L -10.609375 -25.796875 L -4.984375 -30.78125 L -2.890625 -28.40625 L -8.515625 -23.421875 L 6.859375 -6.078125 L 4.265625 -3.78125 L -11.109375 -21.125 L -14.015625 -18.546875 L -16.109375 -20.921875 L -13.203125 -23.5 L -14.734375 -25.21875 C -16.390625 -27.082031 -17.21875 -28.921875 -17.21875 -30.734375 C -17.226562 -32.554688 -16.421875 -34.191406 -14.796875 -35.640625 C -14.054688 -36.285156 -13.34375 -36.828125 -12.65625 -37.265625 C -11.976562 -37.703125 -11.390625 -38.03125 -10.890625 -38.25 L -9.21875 -35.6875 C -9.695312 -35.445312 -10.175781 -35.15625 -10.65625 -34.8125 C -11.132812 -34.476562 -11.617188 -34.09375 -12.109375 -33.65625 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(109.881371, 78.440387)">
+                            <path d="M 5.859375 -14.40625 L 3.1875 -12.890625 C 1.914062 -14.867188 1.253906 -16.726562 1.203125 -18.46875 C 1.148438 -20.21875 1.421875 -21.96875 2.015625 -23.71875 C 2.378906 -24.976562 2.628906 -26.195312 2.765625 -27.375 C 2.898438 -28.550781 2.644531 -29.707031 2 -30.84375 C 1.15625 -32.332031 0.015625 -33.195312 -1.421875 -33.4375 C -2.859375 -33.675781 -4.429688 -33.3125 -6.140625 -32.34375 C -8.285156 -31.132812 -10.144531 -29.050781 -11.71875 -26.09375 L -14.15625 -28.3125 C -12.257812 -31.625 -9.976562 -34.03125 -7.3125 -35.53125 C -4.851562 -36.925781 -2.503906 -37.394531 -0.265625 -36.9375 C 1.972656 -36.488281 3.734375 -35.128906 5.015625 -32.859375 C 5.597656 -31.816406 5.925781 -30.78125 6 -29.75 C 6.082031 -28.726562 6.019531 -27.71875 5.8125 -26.71875 C 5.601562 -25.726562 5.351562 -24.742188 5.0625 -23.765625 C 4.675781 -22.460938 4.429688 -21.316406 4.328125 -20.328125 C 4.234375 -19.335938 4.316406 -18.382812 4.578125 -17.46875 C 4.835938 -16.550781 5.265625 -15.53125 5.859375 -14.40625 Z M 7.34375 -4.15625 L 5.25 -7.859375 L 9.328125 -10.15625 L 11.421875 -6.453125 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(146.823893, 60.631495)">
+                            <path d="M 17.546875 -2.6875 C 14.835938 -2.1875 12.242188 -2.414062 9.765625 -3.375 C 7.296875 -4.34375 5.160156 -5.992188 3.359375 -8.328125 C 1.554688 -10.660156 0.320312 -13.648438 -0.34375 -17.296875 C -0.976562 -20.785156 -0.914062 -23.925781 -0.15625 -26.71875 C 0.59375 -29.519531 1.929688 -31.84375 3.859375 -33.6875 C 5.785156 -35.53125 8.175781 -36.71875 11.03125 -37.25 C 12.820312 -37.570312 14.523438 -37.613281 16.140625 -37.375 C 17.753906 -37.132812 19.492188 -36.628906 21.359375 -35.859375 L 20.671875 -32.640625 C 19.109375 -33.328125 17.644531 -33.78125 16.28125 -34 C 14.925781 -34.226562 13.441406 -34.195312 11.828125 -33.90625 C 9.753906 -33.519531 7.988281 -32.648438 6.53125 -31.296875 C 5.082031 -29.941406 4.066406 -28.144531 3.484375 -25.90625 C 2.910156 -23.664062 2.894531 -21.046875 3.4375 -18.046875 C 3.96875 -15.203125 4.878906 -12.8125 6.171875 -10.875 C 7.460938 -8.945312 9.035156 -7.566406 10.890625 -6.734375 C 12.742188 -5.898438 14.753906 -5.679688 16.921875 -6.078125 C 18.535156 -6.367188 19.972656 -6.878906 21.234375 -7.609375 C 22.503906 -8.335938 23.710938 -9.289062 24.859375 -10.46875 L 26.671875 -7.609375 C 25.410156 -6.359375 24.046875 -5.3125 22.578125 -4.46875 C 21.117188 -3.625 19.441406 -3.03125 17.546875 -2.6875 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(184.255894, 55.083854)">
+                            <path d="M 13.796875 1.765625 C 11.523438 1.554688 9.566406 0.804688 7.921875 -0.484375 C 6.285156 -1.773438 5.066406 -3.488281 4.265625 -5.625 C 3.472656 -7.757812 3.203125 -10.203125 3.453125 -12.953125 C 3.703125 -15.609375 4.410156 -17.910156 5.578125 -19.859375 C 6.742188 -21.804688 8.25 -23.273438 10.09375 -24.265625 C 11.945312 -25.253906 14.023438 -25.644531 16.328125 -25.4375 C 18.617188 -25.21875 20.585938 -24.46875 22.234375 -23.1875 C 23.890625 -21.914062 25.113281 -20.21875 25.90625 -18.09375 C 26.707031 -15.96875 26.984375 -13.546875 26.734375 -10.828125 C 26.484375 -8.171875 25.773438 -5.851562 24.609375 -3.875 C 23.453125 -1.894531 21.941406 -0.40625 20.078125 0.59375 C 18.222656 1.59375 16.128906 1.984375 13.796875 1.765625 Z M 14.140625 -1.46875 C 16.503906 -1.25 18.523438 -1.992188 20.203125 -3.703125 C 21.878906 -5.410156 22.867188 -7.878906 23.171875 -11.109375 C 23.460938 -14.222656 22.953125 -16.789062 21.640625 -18.8125 C 20.328125 -20.832031 18.457031 -21.957031 16.03125 -22.1875 C 13.664062 -22.40625 11.632812 -21.664062 9.9375 -19.96875 C 8.238281 -18.28125 7.238281 -15.832031 6.9375 -12.625 C 6.75 -10.550781 6.929688 -8.707031 7.484375 -7.09375 C 8.046875 -5.476562 8.898438 -4.171875 10.046875 -3.171875 C 11.191406 -2.179688 12.554688 -1.613281 14.140625 -1.46875 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(220.524653, 59.668634)">
+                            <path d="M 23.9375 -19.640625 C 26.4375 -18.691406 28.101562 -17.113281 28.9375 -14.90625 C 29.769531 -12.707031 29.617188 -10.101562 28.484375 -7.09375 L 22.59375 8.515625 L 19.3125 7.28125 L 25.109375 -8.09375 C 25.929688 -10.257812 26.0625 -12.097656 25.5 -13.609375 C 24.9375 -15.117188 23.753906 -16.21875 21.953125 -16.90625 C 20.347656 -17.507812 18.6875 -17.453125 16.96875 -16.734375 C 15.257812 -16.023438 13.734375 -14.660156 12.390625 -12.640625 L 6.671875 2.515625 L 3.375 1.28125 L 12.671875 -23.359375 L 15.96875 -22.125 L 14.25 -17.578125 C 15.550781 -18.828125 17.023438 -19.65625 18.671875 -20.0625 C 20.328125 -20.476562 22.082031 -20.335938 23.9375 -19.640625 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(253.905473, 73.51525)">
+                            <path d="M 28.28125 -12.640625 C 30.4375 -11.078125 31.625 -9.117188 31.84375 -6.765625 C 32.0625 -4.421875 31.226562 -1.945312 29.34375 0.65625 L 19.546875 14.171875 L 16.71875 12.109375 L 26.359375 -1.203125 C 27.722656 -3.078125 28.332031 -4.816406 28.1875 -6.421875 C 28.039062 -8.023438 27.1875 -9.390625 25.625 -10.515625 C 24.238281 -11.523438 22.625 -11.910156 20.78125 -11.671875 C 18.945312 -11.429688 17.113281 -10.519531 15.28125 -8.9375 L 5.765625 4.1875 L 2.921875 2.125 L 18.375 -19.203125 L 21.21875 -17.140625 L 18.359375 -13.1875 C 19.953125 -14.050781 21.597656 -14.46875 23.296875 -14.4375 C 25.003906 -14.40625 26.664062 -13.804688 28.28125 -12.640625 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(282.454799, 95.746415)">
+                            <path d="M 23.9375 10.609375 L 12.9375 -2.953125 C 10.820312 -0.953125 9.613281 1.125 9.3125 3.28125 C 9.007812 5.4375 9.609375 7.4375 11.109375 9.28125 C 11.878906 10.238281 12.765625 11.0625 13.765625 11.75 C 14.773438 12.4375 15.863281 12.960938 17.03125 13.328125 L 15.125 15.9375 C 13.832031 15.46875 12.644531 14.851562 11.5625 14.09375 C 10.488281 13.34375 9.441406 12.335938 8.421875 11.078125 C 6.960938 9.285156 6.113281 7.351562 5.875 5.28125 C 5.644531 3.207031 6.019531 1.148438 7 -0.890625 C 7.976562 -2.941406 9.539062 -4.835938 11.6875 -6.578125 C 13.757812 -8.253906 15.875 -9.375 18.03125 -9.9375 C 20.195312 -10.5 22.257812 -10.488281 24.21875 -9.90625 C 26.175781 -9.320312 27.894531 -8.125 29.375 -6.3125 C 30.644531 -4.738281 31.390625 -3.050781 31.609375 -1.25 C 31.835938 0.550781 31.5625 2.328125 30.78125 4.078125 C 30 5.828125 28.753906 7.394531 27.046875 8.78125 C 26.484375 9.238281 25.941406 9.609375 25.421875 9.890625 C 24.910156 10.179688 24.414062 10.421875 23.9375 10.609375 Z M 26.84375 -4.3125 C 25.488281 -5.976562 23.796875 -6.863281 21.765625 -6.96875 C 19.734375 -7.070312 17.546875 -6.347656 15.203125 -4.796875 L 24.328125 6.453125 C 26.460938 4.804688 27.75 3.007812 28.1875 1.0625 C 28.625 -0.875 28.175781 -2.664062 26.84375 -4.3125 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(303.506364, 123.749351)">
+                            <path d="M 5.515625 12.9375 C 4.535156 10.832031 4.175781 8.742188 4.4375 6.671875 C 4.695312 4.609375 5.535156 2.691406 6.953125 0.921875 C 8.378906 -0.835938 10.363281 -2.304688 12.90625 -3.484375 C 15.40625 -4.648438 17.796875 -5.207031 20.078125 -5.15625 C 22.367188 -5.101562 24.394531 -4.5 26.15625 -3.34375 C 27.925781 -2.1875 29.296875 -0.5625 30.265625 1.53125 C 31.429688 4.039062 31.785156 6.726562 31.328125 9.59375 L 28.171875 9.75 C 28.378906 8.507812 28.425781 7.359375 28.3125 6.296875 C 28.195312 5.234375 27.878906 4.144531 27.359375 3.03125 C 26.316406 0.78125 24.632812 -0.679688 22.3125 -1.359375 C 20 -2.046875 17.367188 -1.703125 14.421875 -0.328125 C 11.492188 1.015625 9.507812 2.785156 8.46875 4.984375 C 7.4375 7.191406 7.457031 9.460938 8.53125 11.796875 C 9.019531 12.859375 9.644531 13.785156 10.40625 14.578125 C 11.175781 15.367188 12.085938 16.097656 13.140625 16.765625 L 10.953125 19.015625 C 9.703125 18.234375 8.632812 17.359375 7.75 16.390625 C 6.875 15.421875 6.128906 14.269531 5.515625 12.9375 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(315.962076, 153.734249)">
+                            <path d="M 1.96875 11.484375 C 1.539062 9.484375 1.785156 7.796875 2.703125 6.421875 C 3.628906 5.054688 5.253906 4.125 7.578125 3.625 L 23.6875 0.171875 L 22.96875 -3.125 L 24.96875 -3.546875 L 26.296875 -2.828125 L 32.4375 0.296875 L 32.765625 1.828125 L 27.578125 2.9375 L 29.15625 10.328125 L 26 11 L 24.421875 3.609375 L 8.875 6.9375 C 7.507812 7.226562 6.507812 7.765625 5.875 8.546875 C 5.238281 9.328125 5.046875 10.296875 5.296875 11.453125 C 5.585938 12.816406 6.179688 14.035156 7.078125 15.109375 L 4.34375 16.375 C 3.144531 14.9375 2.351562 13.304688 1.96875 11.484375 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(322.157064, 191.890803)">
+                            <path d="M 0.828125 26.625 L 21.5 35.828125 L 20.984375 39.453125 L -3.984375 28.015625 L -3.4375 24.140625 L 17.921875 21.265625 L -1.78125 12.515625 L -1.234375 8.6875 L 25.953125 4.625 L 25.421875 8.3125 L 3.015625 11.3125 L 23.703125 20.375 L 23.234375 23.71875 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(313.023463, 236.927606)">
+                            <path d="M 25.1875 17.984375 L 26.578125 14.5625 L 31.5625 16.578125 L 30.171875 20 Z M -2.671875 6.609375 L -1.359375 3.34375 L 23.0625 13.234375 L 21.75 16.5 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(304.792793, 255.831626)">
+                            <path d="M -6.65625 9.578125 C -5.550781 7.835938 -4.191406 6.800781 -2.578125 6.46875 C -0.960938 6.144531 0.847656 6.617188 2.859375 7.890625 L 16.765625 16.71875 L 18.578125 13.875 L 20.3125 14.984375 L 20.734375 16.40625 L 22.921875 22.9375 L 22.09375 24.265625 L 17.609375 21.421875 L 13.546875 27.796875 L 10.828125 26.0625 L 14.890625 19.6875 L 1.46875 11.171875 C 0.289062 10.421875 -0.796875 10.097656 -1.796875 10.203125 C -2.796875 10.316406 -3.613281 10.867188 -4.25 11.859375 C -5 13.035156 -5.425781 14.328125 -5.53125 15.734375 L -8.375 14.71875 C -8.21875 12.851562 -7.644531 11.140625 -6.65625 9.578125 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(289.42497, 278.967646)">
+                            <path d="M 7.484375 30.078125 C 5.554688 31.929688 3.414062 32.765625 1.0625 32.578125 C -1.289062 32.390625 -3.582031 31.132812 -5.8125 28.8125 L -17.40625 16.8125 L -14.875 14.375 L -3.453125 26.203125 C -1.847656 27.867188 -0.242188 28.769531 1.359375 28.90625 C 2.960938 29.050781 4.453125 28.457031 5.828125 27.125 C 7.117188 25.875 7.800781 24.304688 7.875 22.421875 C 7.957031 20.535156 7.296875 18.535156 5.890625 16.421875 L -5.15625 4.984375 L -2.625 2.546875 L 22.375 28.4375 L 19.84375 30.875 L 9.859375 20.53125 C 10.398438 22.21875 10.488281 23.890625 10.125 25.546875 C 9.769531 27.203125 8.890625 28.710938 7.484375 30.078125 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(253.048666, 309.229393)">
+                            <path d="M -14.40625 17.296875 L -7.75 32.28125 L -10.953125 33.703125 L -21.65625 9.625 L -18.453125 8.203125 L -16.484375 12.609375 C -16.429688 10.847656 -15.960938 9.238281 -15.078125 7.78125 C -14.191406 6.320312 -12.859375 5.195312 -11.078125 4.40625 C -8.640625 3.320312 -6.34375 3.269531 -4.1875 4.25 C -2.039062 5.226562 -0.3125 7.203125 1 10.171875 L 7.765625 25.390625 L 4.546875 26.8125 L -2.125 11.78125 C -3.070312 9.664062 -4.273438 8.269531 -5.734375 7.59375 C -7.191406 6.914062 -8.796875 6.960938 -10.546875 7.734375 C -12.117188 8.429688 -13.257812 9.613281 -13.96875 11.28125 C -14.6875 12.945312 -14.832031 14.953125 -14.40625 17.296875 Z "></path>
+                        </g>
+                    </g>
+                    <g fill="#000000" fill-opacity="1">
+                        <g transform="translate(219.264687, 322.638659)">
+                            <path d="M -10.359375 1.34375 C -8.703125 1.050781 -7.113281 0.957031 -5.59375 1.0625 C -4.070312 1.164062 -2.617188 1.414062 -1.234375 1.8125 L -1.28125 5.15625 C -2.664062 4.75 -4.085938 4.476562 -5.546875 4.34375 C -7.015625 4.21875 -8.453125 4.28125 -9.859375 4.53125 C -11.460938 4.800781 -12.757812 5.367188 -13.75 6.234375 C -14.738281 7.097656 -15.113281 8.21875 -14.875 9.59375 C -14.65625 10.851562 -13.992188 11.773438 -12.890625 12.359375 C -11.796875 12.953125 -10.117188 13.394531 -7.859375 13.6875 C -4.929688 13.9375 -2.769531 14.535156 -1.375 15.484375 C 0.0195312 16.429688 0.875 17.835938 1.1875 19.703125 C 1.519531 22.015625 0.976562 23.910156 -0.4375 25.390625 C -1.863281 26.878906 -3.847656 27.847656 -6.390625 28.296875 C -7.703125 28.523438 -9.003906 28.601562 -10.296875 28.53125 C -11.597656 28.457031 -12.867188 28.273438 -14.109375 27.984375 L -14.09375 24.578125 C -12.96875 24.984375 -11.78125 25.222656 -10.53125 25.296875 C -9.28125 25.378906 -8.03125 25.3125 -6.78125 25.09375 C -5.207031 24.820312 -4.019531 24.296875 -3.21875 23.515625 C -2.425781 22.734375 -2.113281 21.742188 -2.28125 20.546875 C -2.476562 19.421875 -3.085938 18.566406 -4.109375 17.984375 C -5.128906 17.410156 -6.753906 16.984375 -8.984375 16.703125 C -12.097656 16.316406 -14.359375 15.617188 -15.765625 14.609375 C -17.171875 13.609375 -18.039062 12.15625 -18.375 10.25 C -18.75 7.925781 -18.171875 5.972656 -16.640625 4.390625 C -15.109375 2.816406 -13.015625 1.800781 -10.359375 1.34375 Z "></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </svg>
+        
+    </a>
+</div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STORIES BANNER ===== -->
+    <section>
+        <div class="section-container">
+            <a href="stories/index.html">
+                <img src="wp-content/uploads/2025/09/Frame-343.png" alt="Stories" class="bde-image2" width="1320" height="526">
+            </a>
+        </div>
+    </section>
+
+  <section>
+    <div class="section-container">
+        <div class="bde-columns-4489-1547">
+            <div class="bde-column-4489-1548">
+                <h2 class="bde-heading-4489-1549">WHAT DO<br>WE HAVE?</h2>
+                <div class="bde-fancy-divider-4489-1550"></div>
+            </div>
+            <div class="bde-column-4489-1551">
+                <div class="bde-advancedslider-4489-1552">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/BUTCHERY_HOME_WDWH-scaled.jpg" alt="BUTCHERY">
+                                        <div class="bde-heading-4489-1557">BUTCHERY</div>
+                                        <div class="bde-text-4489-1558">Age before beauty, always</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/POULTRY_HOME_WDWH-scaled.jpg" alt="POULTRY">
+                                        <div class="bde-heading-4489-1557">POULTRY</div>
+                                        <div class="bde-text-4489-1558">Feathered, wild, and free</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/CHARCUTERIE2.webp" alt="CHARCUTERIE">
+                                        <div class="bde-heading-4489-1557">CHARCUTERIE</div>
+                                        <div class="bde-text-4489-1558">Cured with time, not tricks</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/THE-SEA.webp" alt="THE SEA">
+                                        <div class="bde-heading-4489-1557">THE SEA</div>
+                                        <div class="bde-text-4489-1558">Salt-born, soul-deep</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/salt22.webp" alt="SALTS">
+                                        <div class="bde-heading-4489-1557">SALTS &amp;</div>
+                                        <div class="bde-text-4489-1558">Tiny crystals, big drama</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/NUTS-SEEDS.webp" alt="NUTS & SEEDS">
+                                        <div class="bde-heading-4489-1557">NUTS &amp; SEEDS</div>
+                                        <div class="bde-text-4489-1558">Crunch, chew, repeat</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/DAIRY_HOME_WDWH.jpg" alt="DAIRY">
+                                        <div class="bde-heading-4489-1557">DAIRY</div>
+                                        <div class="bde-text-4489-1558">Fresh, cultured, slightly spoiled</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/Pasta.webp" alt="PASTA">
+                                        <div class="bde-heading-4489-1557">PASTA</div>
+                                        <div class="bde-text-4489-1558">Not all pasta is created equal</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/OLIVES.jpg" alt="OLIVES">
+                                        <div class="bde-heading-4489-1557">OLIVES</div>
+                                        <div class="bde-text-4489-1558">Bitterness done beautifully</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/Mushrooms.jpg" alt="MUSHROOMS">
+                                        <div class="bde-heading-4489-1557">MUSHROOMS</div>
+                                        <div class="bde-text-4489-1558">Forests in disguise</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/BEVERAGES.jpg" alt="BEVERAGES">
+                                        <div class="bde-heading-4489-1557">BEVERAGES</div>
+                                        <div class="bde-text-4489-1558">Liquid stories, bottled</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/DESSERTS.webp" alt="DESSERTS">
+                                        <div class="bde-heading-4489-1557">DESSERTS</div>
+                                        <div class="bde-text-4489-1558">Sweet, not sorry</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/CONDIMENTS_HOME_WDWH.jpg" alt="CONDIMENTS">
+                                        <div class="bde-heading-4489-1557">CONDIMENTS</div>
+                                        <div class="bde-text-4489-1558">The quiet power behind flavour</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/Vegetable.webp" alt="VEGETABLES">
+                                        <div class="bde-heading-4489-1557">VEGETABLES</div>
+                                        <div class="bde-text-4489-1558">Sun, jar, perfection</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/Rice.jpg" alt="RICE">
+                                        <div class="bde-heading-4489-1557">RICE</div>
+                                        <div class="bde-text-4489-1558">Humble grains, noble souls</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/FromTheOven.jpg" alt="FROM THE OVEN">
+                                        <div class="bde-heading-4489-1557">FROM THE OVEN</div>
+                                        <div class="bde-text-4489-1558">Golden, cracked, irresistible</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/FLOUR.webp" alt="FLOUR">
+                                        <div class="bde-heading-4489-1557">FLOUR</div>
+                                        <div class="bde-text-4489-1558">Where it all begins</div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="bde-div-4489-1554">
+                                    <a href="#">
+                                        <img class="bde-image2-4489-1556" src="wp-content/uploads/2025/10/GIFTING.webp" alt="GIFTING">
+                                        <div class="bde-heading-4489-1557">GIFTING</div>
+                                        <div class="bde-text-4489-1558">Wrapped in good taste</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ð¡Ñ‚Ñ€ÐµÐ»ÐºÐ¸ -->
+                    <div class="swiper-button-prev">
+                        <svg viewBox="0 0 187.5 187.5" style="width:32px; height:32px; fill:#222;">
+                            <path d="M93.5 183.855c49.8 0 90.355-40.558 90.355-90.355S143.3 3.14 93.5 3.14 3.14 43.703 3.14 93.5 43.703 183.855 93.5 183.855zm0-172.683c45.379 0 82.324 36.95 82.324 82.328S138.879 175.824 93.5 175.824 11.172 138.878 11.172 93.5 48.121 11.172 93.5 11.172zM41.894 91.492c0-.203.2-.203.2-.402.203-.203.403-.402.606-.601l36.14-36.145c.602-.602 1.605-1.004 2.61-1.004 1.003 0 2.007.402 2.812 1.203 1.606 1.61 1.606 4.016 0 5.625L54.945 89.484h86.743c2.21 0 4.015 1.805 4.015 4.016 0 2.207-1.805 4.016-4.015 4.016H54.945l29.316 29.312c1.606 1.61 1.606 4.02 0 5.625-1.606 1.606-4.016 1.606-5.622 0L42.496 96.308c-.2-.2-.402-.4-.601-.601-.2-.2-.399-.399-.399-.601 0-.2-.203-.2-.203-.403 0-.199 0-.199-.2-.399-.2-.203-.2-.203-.403-.402-.199-.602-.199-1.004 0-1.605 0-.203 0-.203.203-.402.2-.203.2-.203.399-.402.203.199.203 0 .402-.199z"/>
+                        </svg>
+                    </div>
+                    <div class="swiper-button-next">
+                        <svg viewBox="0 0 187.5 187.5" style="width:32px; height:32px; fill:#222;">
+                            <path d="M93.5 3.14c-49.797 0-90.36 40.563-90.36 90.36s40.563 90.355 90.36 90.355 90.355-40.558 90.355-90.355S143.297 3.14 93.5 3.14zm0 172.684c-45.379 0-82.328-36.945-82.328-82.324S48.121 11.172 93.5 11.172s82.324 36.95 82.324 82.328-36.945 82.324-82.324 82.324zm51.602-80.316c0 .199-.2.199-.2.398-.203.203-.402.402-.602.606l-36.144 36.14c-.602.602-1.606 1.004-2.61 1.004-1.003 0-2.007-.402-2.812-1.203-1.606-1.606-1.606-4.016 0-5.625l29.316-29.312H45.309c-2.21 0-4.016-1.805-4.016-4.016 0-2.211 1.805-4.016 4.016-4.016h86.742L102.735 60.168c-1.606-1.61-1.606-4.016 0-5.625 1.606-1.606 4.016-1.606 5.621 0l36.145 36.144c.199.2.402.403.601.602.2.2.203.203.203.402.2.199.2.199.2.402.2.2.2.2.398.4.2.602.2 1.004 0 1.605 0 .2 0 .2-.2.399-.2.203-.2.203-.4.402-.2-.199-.2 0-.402-.195z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    <!-- ===== WE WORK WITH ===== -->
+    <section>
+        <div class="section-container">
+            <div class="bde-text" style="font-size:1.8rem; font-weight:600; margin-top:30px;">WE WORK WITH</div>
+            
+            <!-- ПЕРВАЯ ПАРА: RESTAURANTS ↔ CATERERS и т.д. -->
+            <div class="animated-heading-wrapper">
+                <!-- ТЕКСТ СЛЕВА -->
+                <div class="bde-animated-heading">
+                    <h2 class="word-rotate" data-words='["RESTAURANTS", "CATERERS", "PROVISIONERS", "CHEFS", "COMPANIES", "BISTROS", "HOTELS"]'>RESTAURANTS</h2>
+                </div>
+
+                <!-- ИКОНКА В КОНЦЕ СТРОКИ (СПРАВА) -->
+                <a href="wholesale/index.html" class="wholesale-link" aria-label="Wholesale">
+                    <svg width="80" height="80" viewBox="0 0 375 375">
+                        <path d="M 69.628906 76.699219 C 8.5625 141.542969 11.640625 244.101562 76.484375 305.167969 C 141.328125 366.234375 243.886719 363.15625 304.953125 298.3125 C 366.019531 233.46875 362.945312 130.910156 298.097656 69.84375 C 233.253906 8.777344 130.699219 11.851562 69.628906 76.699219 Z M 294.496094 288.464844 C 238.84375 347.554688 145.425781 350.359375 86.335938 294.707031 C 27.242188 239.058594 24.4375 145.640625 80.089844 86.546875 C 135.738281 27.453125 229.15625 24.652344 288.25 80.300781 C 347.34375 135.953125 350.144531 229.371094 294.496094 288.464844 Z M 253.191406 122.769531 C 253.453125 123.015625 253.207031 123.277344 253.46875 123.523438 C 253.480469 124.03125 253.496094 124.539062 253.511719 125.046875 L 256.253906 216.433594 C 256.300781 217.957031 255.59375 219.757812 254.359375 221.066406 C 253.128906 222.371094 251.375 223.1875 249.34375 223.246094 C 245.28125 223.371094 242.144531 220.414062 242.023438 216.351562 L 239.800781 142.226562 L 133.425781 255.183594 C 130.714844 258.058594 126.144531 258.195312 123.269531 255.488281 C 120.394531 252.777344 120.257812 248.210938 122.964844 245.332031 L 229.339844 132.378906 L 155.214844 134.601562 C 151.152344 134.722656 148.015625 131.769531 147.894531 127.707031 C 147.773438 123.644531 150.726562 120.507812 154.789062 120.386719 L 246.175781 117.644531 C 246.683594 117.628906 247.191406 117.613281 247.699219 117.597656 C 247.699219 117.597656 248.207031 117.582031 248.46875 117.828125 C 248.730469 118.074219 248.976562 117.8125 249.238281 118.0625 C 249.5 118.308594 249.5 118.308594 250.007812 118.292969 C 250.269531 118.539062 250.269531 118.539062 250.777344 118.523438 C 251.804688 119 252.328125 119.492188 252.867188 120.492188 C 253.128906 120.738281 253.128906 120.738281 253.144531 121.246094 C 253.40625 121.492188 253.40625 121.492188 253.421875 122 C 252.914062 122.015625 253.175781 122.261719 253.191406 122.769531 Z"></path>
+                    </svg>
+                </a>
+            </div>
+            <div class="section-divider" style="margin:8px 0 12px;"></div>
+
+            <!-- ВТОРАЯ ПАРА: DELIS ↔ YOU -->
+            <div class="animated-heading-wrapper">
+                <div class="bde-animated-heading">
+                    <h2 class="word-rotate" data-words='["DELIS", "ARTISANS", "OFFICES", "KITCHENS", "GROCERS", "WINEBARS", "YOU"]'>DELIS</h2>
+                </div>
+            </div>
+            <div class="section-divider" style="margin:8px 0 12px;"></div>
+
+            <!-- ТРЕТЬЯ ПАРА: YACHTS ↔ JETS -->
+            <div class="animated-heading-wrapper">
+                <div class="bde-animated-heading">
+                    <h2 class="word-rotate" data-words='["YACHTS", "COMPANY KITCHENS", "PRODUCERS", "ENTHUSIASTS", "SHOPS", "EMBASSIES", "PRIVATE JETS"]'>YACHTS</h2>
+                </div>
+            </div>
+            <div class="section-divider" style="margin:8px 0 12px;"></div>
+
+        </div>
+    </section>
+    <!-- ===== LATEST STORIES ===== -->
+    <section>
+        <div class="section-container">
+            <h2 class="section-title1">LATEST STORIES</h2>
+            <div class="bde-columns-4489-1371">
+                <div class="ee-post">
+                    <a href="the-logic-of-lineage/index.html">
+                        <div class="masker masker--lineage">
+                            <img src="wp-content/uploads/2025/10/Gambuzza-Gallery-8-1024x738-1-e1760115072649.jpg" alt="The Logic of Lineage">
+                        </div>
+                        <h5>The Logic of Lineage</h5>
+                        <div class="bde-text">Gambúzza, Italy In the fertile soils of Ispica on Sicily's southeast coast, sesame plants sway in the sun. Here, the Gambúzza family has tended fields since the 1960s. They still sow by hand, weed by hand and lay the stalks to dry under the summer sky. No herbicides or pesticides are used; the farm ...</div>
+                    </a>
+                </div>
+                <div class="ee-post">
+                    <a href="bottling-messinian-heritage/index.html">
+                        <div class="masker masker--heritage">
+                            <img src="wp-content/uploads/2025/10/GrekaIcons_olive-tree.jpg" alt="Bottling Messinian Heritage">
+                        </div>
+                        <h5>Bottling Messinian Heritage</h5>
+                        <div class="bde-text">Greka Icons, Greece In Messinia, olive groves tumble towards the Ionian Sea and fig trees cling to stone terraces. Greka Icons was created in 2012 to capture these landscapes in jars and bottles. The company's philosophy is simple: use ancestral recipes and local ingredients to revive Messinia's cul...</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOOK AT US ===== -->
+    <section>
+        <div class="section-container">
+            <h2 class="section-title">LOOK AT US</h2>
+            <div class="ee-gallery">
+    
+    <!-- ВЕРХНИЙ РЯД (3 картинки) -->
+    <div class="ee-gallery-item item-1">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/LAU_LANDSCAPE01.jpg" alt="LAU LANDSCAPE" loading="lazy">
+        </figure>
+    </div>
+
+    <div class="ee-gallery-item item-2">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/VacapunkEffect.gif" alt="Vacapunk Effect" loading="lazy">
+        </figure>
+    </div>
+
+    <div class="ee-gallery-item item-3">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/N1050875-scaled.jpg" alt="N1050875" loading="lazy">
+        </figure>
+    </div>
+    </div>
+
+    <!-- НИЖНИЙ РЯД (3 картинки с другими пропорциями) -->
+     <div class="ee-gallery1">
+    <div class="ee-gallery-item item-4">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/TRIP20FARM20OF20IDEAS-0053-scaled.jpg" alt="TRIP20FARM20OF20IDEAS-0053" loading="lazy">
+        </figure>
+    </div>
+
+    <div class="ee-gallery-item item-5">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/SERGIO_GIF_LAU.gif" alt="SERGIO GIF LAU" loading="lazy">
+        </figure>
+    </div>
+
+    <div class="ee-gallery-item item-6">
+        <figure class="ee-gallery-item-figure">
+            <img src="wp-content/uploads/2025/10/DSF8241-scaled.jpg" alt="DSF8241" loading="lazy">
+        </figure>
+    </div>
+
+</div>
+</section>
+
+    <!-- ===== MORE ABOUT US ===== -->
+    <section>
+    <div class="section-container-button1">
+        <!-- Добавлен класс bde-icon-box--lineage для специфичных стилей -->
+        <a href="stories/index.html" class="bde-icon-box bde-icon-box--lineage">
+            <div class="bde-icon-box__text">
+                <span>MORE</span>
+                <span>ABOUT</span>
+                <span>US</span>
+            </div>
+            <div class="bde-icon-box__icon-wrap">
+                <!-- Здесь сохранен ваш исходный SVG-путь из желтой кнопки -->
+                <svg viewBox="0 0 375 375">
+                    <path d="M 69.628906 76.699219 C 8.5625 141.542969 11.640625 244.101562 76.484375 305.167969 C 141.328125 366.234375 243.886719 363.15625 304.953125 298.3125 C 366.019531 233.46875 362.945312 130.910156 298.097656 69.84375 C 233.253906 8.777344 130.699219 11.851562 69.628906 76.699219 Z M 294.496094 288.464844 C 238.84375 347.554688 145.425781 350.359375 86.335938 294.707031 C 27.242188 239.058594 24.4375 145.640625 80.089844 86.546875 C 135.738281 27.453125 229.15625 24.652344 288.25 80.300781 C 347.34375 135.953125 350.144531 229.371094 294.496094 288.464844 Z M 253.191406 122.769531 C 253.453125 123.015625 253.207031 123.277344 253.46875 123.523438 C 253.480469 124.03125 253.496094 124.539062 253.511719 125.046875 L 256.253906 216.433594 C 256.300781 217.957031 255.59375 219.757812 254.359375 221.066406 C 253.128906 222.371094 251.375 223.1875 249.34375 223.246094 C 245.28125 223.371094 242.144531 220.414062 242.023438 216.351562 L 239.800781 142.226562 L 133.425781 255.183594 C 130.714844 258.058594 126.144531 258.195312 123.269531 255.488281 C 120.394531 252.777344 120.257812 248.210938 122.964844 245.332031 L 229.339844 132.378906 L 155.214844 134.601562 C 151.152344 134.722656 148.015625 131.769531 147.894531 127.707031 C 147.773438 123.644531 150.726562 120.507812 154.789062 120.386719 L 246.175781 117.644531 C 246.683594 117.628906 247.191406 117.613281 247.699219 117.597656 C 247.699219 117.597656 248.207031 117.582031 248.46875 117.828125 C 248.730469 118.074219 248.976562 117.8125 249.238281 118.0625 C 249.5 118.308594 249.5 118.308594 250.007812 118.292969 C 250.269531 118.539062 250.269531 118.539062 250.777344 118.523438 C 251.804688 119 252.328125 119.492188 252.867188 120.492188 C 253.128906 120.738281 253.128906 120.738281 253.144531 121.246094 C 253.40625 121.492188 253.40625 121.492188 253.421875 122 C 252.914062 122.015625 253.175781 122.261719 253.191406 122.769531 Z"/>
+                </svg>
+            </div>
+        </a>
+    </div>
+</section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bde-section-7604-100">
+        <div class="section-container">
+            <div class="bde-columns-7604-104">
+                <div>
+                    <h3>CARNIVALE</h3>
+                    <div class="bde-text">An homage to the timeless relationship between humans, the land, and the life it nurtures, expressed through the language of food, CARNIVALE exists to spoil you with exceptional products that reflect this essential connection. On a daily basis, we supply extraordinary foods from across Europe to professionals, kitchens and homes.</div>
+                    <div class="bde-social-icons">
+                        <a href="https://www.instagram.com/carnivale.be" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 32 32"><path d="M16 2.881c4.275 0 4.781 0.019 6.462 0.094 1.563 0.069 2.406 0.331 2.969 0.55 0.744 0.288 1.281 0.638 1.837 1.194 0.563 0.563 0.906 1.094 1.2 1.838 0.219 0.563 0.481 1.412 0.55 2.969 0.075 1.688 0.094 2.194 0.094 6.463s-0.019 4.781-0.094 6.463c-0.069 1.563-0.331 2.406-0.55 2.969-0.288 0.744-0.637 1.281-1.194 1.837-0.563 0.563-1.094 0.906-1.837 1.2-0.563 0.219-1.413 0.481-2.969 0.55-1.688 0.075-2.194 0.094-6.463 0.094s-4.781-0.019-6.463-0.094c-1.563-0.069-2.406-0.331-2.969-0.55-0.744-0.288-1.281-0.637-1.838-1.194-0.563-0.563-0.906-1.094-1.2-1.837-0.219-0.563-0.481-1.413-0.55-2.969-0.075-1.688-0.094-2.194-0.094-6.463s0.019-4.781 0.094-6.463c0.069-1.563 0.331-2.406 0.55-2.969 0.288-0.744 0.638-1.281 1.194-1.838 0.563-0.563 1.094-0.906 1.838-1.2 0.563-0.219 1.412-0.481 2.969-0.55 1.681-0.075 2.188-0.094 6.463-0.094zM16 0c-4.344 0-4.887 0.019-6.594 0.094-1.7 0.075-2.869 0.35-3.881 0.744-1.056 0.412-1.95 0.956-2.837 1.85-0.894 0.888-1.438 1.781-1.85 2.831-0.394 1.019-0.669 2.181-0.744 3.881-0.075 1.713-0.094 2.256-0.094 6.6s0.019 4.887 0.094 6.594c0.075 1.7 0.35 2.869 0.744 3.881 0.413 1.056 0.956 1.95 1.85 2.837 0.887 0.887 1.781 1.438 2.831 1.844 1.019 0.394 2.181 0.669 3.881 0.744 1.706 0.075 2.25 0.094 6.594 0.094s4.888-0.019 6.594-0.094c1.7-0.075 2.869-0.35 3.881-0.744 1.050-0.406 1.944-0.956 2.831-1.844s1.438-1.781 1.844-2.831c0.394-1.019 0.669-2.181 0.744-3.881 0.075-1.706 0.094-2.25 0.094-6.594s-0.019-4.887-0.094-6.594c-0.075-1.7-0.35-2.869-0.744-3.881-0.394-1.063-0.938-1.956-1.831-2.844-0.887-0.887-1.781-1.438-2.831-1.844-1.019-0.394-2.181-0.669-3.881-0.744-1.712-0.081-2.256-0.1-6.6-0.1v0z"/><path d="M16 7.781c-4.537 0-8.219 3.681-8.219 8.219s3.681 8.219 8.219 8.219 8.219-3.681 8.219-8.219c0-4.537-3.681-8.219-8.219-8.219zM16 21.331c-2.944 0-5.331-2.387-5.331-5.331s2.387-5.331 5.331-5.331c2.944 0 5.331 2.387 5.331 5.331s-2.387 5.331-5.331 5.331z"/><path d="M26.462 7.456c0 1.060-0.859 1.919-1.919 1.919s-1.919-0.859-1.919-1.919c0-1.060 0.859-1.919 1.919-1.919s1.919 0.859 1.919 1.919z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/fidel-gastro" target="_blank" aria-label="LinkedIn">
+                            <svg viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul class="bde-menu-list-vertical">
+                        <li><a href="home/index.html">Home</a></li>
+                        <li><a href="wholesale/index.html">Wholesale</a></li>
+                        <li><a href="stories/index.html">Stories</a></li>
+                        <li><a href="index.html">Catalog</a></li>
+                        <li><a href="#">Shop</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact us</h4>
+                    <div><a href="cdn-cgi/l/email-protection.html#e5ac8b838aa58684978b8c93848b82cb8780">[email&#160;protected]</a></div>
+                    <div><a href="https://wa.me/0032477092497">Whatsapp : +32 477 09 24 97</a></div>
+                    <div>Phone : +32 3 361 05 20</div>
+                    <div>Address : Gentseweg 309 C06, 9120 Beveren-Waas, Belgium</div>
+                </div>
+            </div>
+            <div class="bde-fancy-divider-7604-114"></div>
+            <div class="bde-rich-text">
+                <h2>Â© CARNIVALE 2024 &nbsp;&nbsp; <a href="privacy-policy/index.html">Privacy Policy</a> &nbsp;&nbsp; <a href="terms-and-conditions/index.html">Terms &amp; Conditions</a> &nbsp;&nbsp; <a href="cookie-policy/index.html">Cookie Policy</a></h2>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const swiper = new Swiper('.mySwiper', {
+                slidesPerView: 3,
+                spaceBetween: 20,
+                loop: true,
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                autoplay: false,
+                speed: 600,
+                breakpoints: {
+                    320: { slidesPerView: 1, spaceBetween: 0 },
+                    480: { slidesPerView: 2, spaceBetween: 10 },
+                    768: { slidesPerView: 2, spaceBetween: 15 },
+                    1024: { slidesPerView: 3, spaceBetween: 20 }
+                }
+            });
+        });
+    </script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const wordElements = document.querySelectorAll('.word-rotate');
+
+    function animateWord(element) {
+        const words = JSON.parse(element.getAttribute('data-words'));
+        const currentText = element.textContent;
+        let currentIndex = words.indexOf(currentText);
+        const nextIndex = (currentIndex + 1) % words.length;
+        const nextWord = words[nextIndex];
+
+        element.classList.remove('flip-in', 'visible');
+
+        setTimeout(() => {
+            element.classList.add('flip-out');
+
+            setTimeout(() => {
+                element.textContent = nextWord;
+                element.classList.remove('flip-out');
+                element.classList.add('flip-in');
+
+                setTimeout(() => {
+                    element.classList.remove('flip-in');
+                    element.classList.add('visible');
+                }, 300);
+
+            }, 300);
+        }, 50);
+    }
+
+    
+    wordElements.forEach(element => {
+        function loop() {
+            animateWord(element);
+
+          
+            const delay = 1000 + Math.random() * 2000;
+
+            setTimeout(loop, delay);
+        }
+
+    
+        const startDelay = Math.random() * 2000;
+        setTimeout(loop, startDelay);
+    });
+});</script>
+</body>
+</html>
